@@ -789,7 +789,7 @@
    "nba_reason": "",
    "nba_seen": "",
    "nba_status": "",
-   "return": "2026-12-07",
+   "return": "2026-12-30",
    "status": "Out",
    "team": "Golden State Warriors"
   },
@@ -828,30 +828,6 @@
    "return": "2026-12-15",
    "status": "Out",
    "team": "Cleveland Cavaliers"
-  },
-  "nba|hawks|jalen wilson": {
-   "comment": "",
-   "detail": "G League - Two-Way",
-   "espn_status": "",
-   "name": "Jalen Wilson",
-   "nba_reason": "G League - Two-Way",
-   "nba_seen": "2026-12-04T15:29:33.340005+00:00",
-   "nba_status": "Questionable",
-   "return": "",
-   "status": "Questionable",
-   "team": "Atlanta Hawks"
-  },
-  "nba|hawks|rafael castro": {
-   "comment": "",
-   "detail": "G League - Two-Way",
-   "espn_status": "",
-   "name": "Rafael Castro",
-   "nba_reason": "G League - Two-Way",
-   "nba_seen": "2026-12-04T15:29:33.340005+00:00",
-   "nba_status": "Questionable",
-   "return": "",
-   "status": "Questionable",
-   "team": "Atlanta Hawks"
   },
   "noah penda|magic": {
    "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",

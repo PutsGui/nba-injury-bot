@@ -31,11 +31,23 @@
    "espn_status": "Out",
    "name": "Asa Newell",
    "nba_reason": "Left Great Toe Surgery",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2027-03-17",
    "status": "Out",
    "team": "Atlanta Hawks"
+  },
+  "austin reaves|lakers": {
+   "comment": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+   "detail": "Heel",
+   "espn_status": "Day-To-Day",
+   "name": "Austin Reaves",
+   "nba_reason": "",
+   "nba_seen": "",
+   "nba_status": "",
+   "return": "2026-12-10",
+   "status": "Day-To-Day",
+   "team": "Los Angeles Lakers"
   },
   "ben sheppard|pacers": {
    "comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
@@ -127,7 +139,7 @@
    "espn_status": "Out",
    "name": "Cameron Boozer",
    "nba_reason": "Right Medial Ankle Sprain",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-21",
    "status": "Out",
@@ -144,18 +156,6 @@
    "return": "2027-03-02",
    "status": "Out",
    "team": "Oklahoma City Thunder"
-  },
-  "cedric coward|grizzlies": {
-   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "detail": "Right Calf Soreness",
-   "espn_status": "Day-To-Day",
-   "name": "Cedric Coward",
-   "nba_reason": "Right Calf Soreness",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
-   "nba_status": "Questionable",
-   "return": "2026-12-08",
-   "status": "Questionable",
-   "team": "Memphis Grizzlies"
   },
   "chet holmgren|thunder": {
    "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
@@ -175,7 +175,7 @@
    "espn_status": "Out",
    "name": "CJ McCollum",
    "nba_reason": "Left Calf Strain",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-19",
    "status": "Out",
@@ -206,8 +206,8 @@
    "team": "Portland Trail Blazers"
   },
   "dean wade|76ers": {
-   "comment": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "detail": "Illness",
+   "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "detail": "Hamstring",
    "espn_status": "Out",
    "name": "Dean Wade",
    "nba_reason": "",
@@ -230,7 +230,7 @@
    "team": "Washington Wizards"
   },
   "dejounte murray|suns": {
-   "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+   "comment": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
    "detail": "Not Injury Related",
    "espn_status": "Out",
    "name": "Dejounte Murray",
@@ -307,7 +307,7 @@
    "espn_status": "Out",
    "name": "GG Jackson",
    "nba_reason": "Left 5th Metatarsal Fracture",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2027-01-18",
    "status": "Out",
@@ -331,7 +331,7 @@
    "espn_status": "Out",
    "name": "Henri Veesaar",
    "nba_reason": "Right ACL Repair / Surgery",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2027-07-01",
    "status": "Out",
@@ -386,7 +386,7 @@
    "team": "Oklahoma City Thunder"
   },
   "jamal murray|nuggets": {
-   "comment": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+   "comment": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
    "detail": "Left Ankle",
    "espn_status": "Day-To-Day",
    "name": "Jamal Murray",
@@ -410,14 +410,14 @@
    "team": "Washington Wizards"
   },
   "jaren jackson|jazz": {
-   "comment": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
+   "comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
    "detail": "Right Knee",
    "espn_status": "Out",
    "name": "Jaren Jackson Jr.",
    "nba_reason": "",
    "nba_seen": "",
    "nba_status": "",
-   "return": "2026-12-14",
+   "return": "2026-12-23",
    "status": "Out",
    "team": "Utah Jazz"
   },
@@ -439,14 +439,14 @@
    "espn_status": "Out",
    "name": "Jayden Quaintance",
    "nba_reason": "Right Knee Surgery",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-13",
    "status": "Out",
    "team": "San Antonio Spurs"
   },
   "jaylen brown|76ers": {
-   "comment": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+   "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
    "detail": "Left Hamstring",
    "espn_status": "Out",
    "name": "Jaylen Brown",
@@ -482,15 +482,15 @@
    "team": "Oklahoma City Thunder"
   },
   "jerami grant|grizzlies": {
-   "comment": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "detail": "Left Calf Strain",
    "espn_status": "Out",
    "name": "Jerami Grant",
    "nba_reason": "Left Calf Strain",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
-   "nba_status": "Questionable",
-   "return": "2026-12-08",
-   "status": "Questionable",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
+   "nba_status": "Out",
+   "return": "2026-12-11",
+   "status": "Out",
    "team": "Memphis Grizzlies"
   },
   "jimmy butler|warriors": {
@@ -650,14 +650,14 @@
    "team": "Miami Heat"
   },
   "kon knueppel|hornets": {
-   "comment": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+   "comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
    "detail": "Left Hamstring Strain",
    "espn_status": "Out",
    "name": "Kon Knueppel",
    "nba_reason": "Left Hamstring Strain",
    "nba_seen": "2026-12-07T16:27:27.964425+00:00",
    "nba_status": "Out",
-   "return": "2026-12-12",
+   "return": "2026-12-16",
    "status": "Out",
    "team": "Charlotte Hornets"
   },
@@ -686,7 +686,7 @@
    "team": "Minnesota Timberwolves"
   },
   "lauri markkanen|jazz": {
-   "comment": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+   "comment": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
    "detail": "Right Hand Fracture",
    "espn_status": "Out",
    "name": "Lauri Markkanen",
@@ -703,11 +703,35 @@
    "espn_status": "Out",
    "name": "Luguentz Dort",
    "nba_reason": "Left Shoulder AC Joint Sprain",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-17",
    "status": "Out",
    "team": "Atlanta Hawks"
+  },
+  "luka doncic|lakers": {
+   "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+   "detail": "Calf",
+   "espn_status": "Day-To-Day",
+   "name": "Luka Doncic",
+   "nba_reason": "",
+   "nba_seen": "",
+   "nba_status": "",
+   "return": "2026-12-10",
+   "status": "Day-To-Day",
+   "team": "Los Angeles Lakers"
+  },
+  "luke kornet|spurs": {
+   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "detail": "Personal",
+   "espn_status": "Out",
+   "name": "Luke Kornet",
+   "nba_reason": "Personal Reasons",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
+   "nba_status": "Out",
+   "return": "2026-12-13",
+   "status": "Out",
+   "team": "San Antonio Spurs"
   },
   "marcus sasser|mavericks": {
    "comment": "Sasser (leg) won't play Friday against the Spurs.",
@@ -775,7 +799,7 @@
    "espn_status": "Out",
    "name": "Mouhamed Gueye",
    "nba_reason": "Left Foot Fracture",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-19",
    "status": "Out",
@@ -811,11 +835,23 @@
    "espn_status": "",
    "name": "Karim Lopez",
    "nba_reason": "G League - On Assignment",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "",
    "status": "Out",
    "team": "Memphis Grizzlies"
+  },
+  "nba|hawks|rafael castro": {
+   "comment": "",
+   "detail": "Coach's Decision",
+   "espn_status": "",
+   "name": "Rafael Castro",
+   "nba_reason": "Coach's Decision",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
+   "nba_status": "Out",
+   "return": "",
+   "status": "Out",
+   "team": "Atlanta Hawks"
   },
   "noah penda|magic": {
    "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
@@ -866,7 +902,7 @@
    "team": "Chicago Bulls"
   },
   "og anunoby|knicks": {
-   "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
    "detail": "Right Hamstring Soreness",
    "espn_status": "Day-To-Day",
    "name": "OG Anunoby",
@@ -919,7 +955,7 @@
    "espn_status": "Out",
    "name": "Richie Saunders",
    "nba_reason": "Right Knee Surgery",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2027-01-18",
    "status": "Out",
@@ -936,18 +972,6 @@
    "return": "2026-12-10",
    "status": "Questionable",
    "team": "Toronto Raptors"
-  },
-  "scotty pippen|grizzlies": {
-   "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "detail": "Back Soreness",
-   "espn_status": "Out",
-   "name": "Scotty Pippen Jr.",
-   "nba_reason": "Lumbar Disc Herniation",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
-   "nba_status": "Questionable",
-   "return": "2026-12-08",
-   "status": "Questionable",
-   "team": "Memphis Grizzlies"
   },
   "sergio de larrea|mavericks": {
    "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
@@ -1039,7 +1063,7 @@
    "espn_status": "Out",
    "name": "Tobias Harris",
    "nba_reason": "Left Calf Strain",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
    "nba_status": "Out",
    "return": "2026-12-13",
    "status": "Out",
@@ -1070,15 +1094,15 @@
    "team": "Washington Wizards"
   },
   "ty jerome|grizzlies": {
-   "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "detail": "Hamstring",
-   "espn_status": "Day-To-Day",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "detail": "Right Hamstring Strain",
+   "espn_status": "Out",
    "name": "Ty Jerome",
-   "nba_reason": "Right Hamstring Soreness",
-   "nba_seen": "2026-12-08T16:57:01.410343+00:00",
-   "nba_status": "Questionable",
-   "return": "2026-12-08",
-   "status": "Questionable",
+   "nba_reason": "Right Hamstring Strain",
+   "nba_seen": "2026-12-09T02:14:29.661955+00:00",
+   "nba_status": "Out",
+   "return": "2026-12-11",
+   "status": "Out",
    "team": "Memphis Grizzlies"
   },
   "vit krejci|blazers": {

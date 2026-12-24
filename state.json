@@ -265,6 +265,18 @@
    "status": "Out",
    "team": "Portland Trail Blazers"
   },
+  "darius garland|clippers": {
+   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "detail": "Ankle",
+   "espn_status": "Day-To-Day",
+   "name": "Darius Garland",
+   "nba_reason": "",
+   "nba_seen": "",
+   "nba_status": "",
+   "return": "2026-12-26",
+   "status": "Day-To-Day",
+   "team": "LA Clippers"
+  },
   "darryn peterson|jazz": {
    "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
    "detail": "Right Groin Strain",
@@ -324,18 +336,6 @@
    "return": "2026-12-30",
    "status": "Out",
    "team": "Phoenix Suns"
-  },
-  "donte divincenzo|timberwolves": {
-   "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "detail": "Right Achilles Surgery",
-   "espn_status": "Out",
-   "name": "Donte DiVincenzo",
-   "nba_reason": "Right Achilles Tendon Repair / Surgery",
-   "nba_seen": "2026-12-24T02:57:22.746752+00:00",
-   "nba_status": "Out",
-   "return": "2027-01-03",
-   "status": "Out",
-   "team": "Minnesota Timberwolves"
   },
   "franz wagner|magic": {
    "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
